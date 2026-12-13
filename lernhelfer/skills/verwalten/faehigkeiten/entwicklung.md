@@ -233,8 +233,7 @@ Einmal pro Chat, vor der ersten Änderung oder dem ersten Export.
      im Repository `github.com/ohmtools/claude-plugins`): Schrift
      Geist, sonst die serifenlose Schrift des Werkzeugs, Zahlen als Daten in
      Monospace, Formeln in der Mathe-Schrift des Werkzeugs, Schwarz und Grau,
-     keine Großbuchstaben und keine gesperrte Schrift, Linien statt Kästen
-     und Flächen. Rot nur für das, was eine Lösung oder Ergänzung hinzufügt.
+     keine Großbuchstaben und keine gesperrte Schrift. Rot nur für das, was eine Lösung oder Ergänzung hinzufügt.
      Farben stehen nur mit ihren Namen aus
      `kopie:skills/lernen/vorlagen/ohmtools-colors.sty` (z.B.
      `ohmAccentRed`), nie mit Werten. Diese Datei ist eine unveränderte Kopie aus dem

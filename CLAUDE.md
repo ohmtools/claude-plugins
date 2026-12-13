@@ -230,7 +230,7 @@ Diese Stellen sind bewusst doppelt und müssen übereinstimmen:
     Literatur und Anhang; Ergänzungen ohne Randinformationen:
     `skript-verbessern.md`, `ANLEITUNG.md` der Vorlage (Kapitel 2, Regeln 5
     und 6, Kapitel 3, 7, 8 und 15), `helfen/SKILL.md`.
-  - Endmarke „Ende der Ergänzung“: `DESIGN.md` in `ohmtools/design`
+  - Endmarke „Ende der Ergänzung“: `DESIGN.md` in `ohmtools/lernhelfer-skript`
     („Original and Ergänzung“), `ergaenzungen.tsx` und `ANLEITUNG.md`
     (Kapitel 7) der Vorlage, `helfen/SKILL.md`.
   - Etappen (etwa 20 Seiten aus ganzen Kapiteln, lange Kapitel geteilt, ein

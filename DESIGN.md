@@ -1,7 +1,7 @@
 # The Lernhelfer's worksheet
 
-How the printed worksheet looks (`lernhelfer/skills/lernen/vorlagen/`): a
-datasheet of tables, lines and plain type. These rules bind the worksheet
+How the printed worksheet looks (`lernhelfer/skills/lernen/vorlagen/`).
+These rules bind the worksheet
 only; they were once the section "Documents" of ohmtools/design and moved
 here when that repository was cut down to what every project shares
 (2026-12-13). Shared and still there: the colour scheme (its `DESIGN.md`,
@@ -17,8 +17,7 @@ the colours for LaTeX in `dist/ohmtools-colors.sty`) and the logo.
   units in tables, file names. Labels and words stay in Geist.
 - Formulas in the toolchain's math font (italic variables, upright units and
   numbers, `,` as decimal mark), never in Geist.
-- **No frame around the page, no coloured bars or bands, no boxes, no
-  fills.** Structure comes from lines and space: 1px `foreground` lines for
+- Lines: 1px `foreground` lines for
   the strong edges (under the running head, above the footer, under a table
   head, at a table's end), 1px `border` lines between rows and parts.
 - Radii as in the app: 6px for badges and number tiles, 4px for check boxes.

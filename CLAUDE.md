@@ -51,7 +51,8 @@ die die Änderung betrifft, vollständig.
 - Das Aussehen der Übungsblatt-Vorlage steht in `DESIGN.md` hier (früher der
   Abschnitt „Documents“ von https://github.com/ohmtools/design) und wird
   hier entschieden. Aus dem Design-Repository kommen nur das Farbschema
-  (Farben nur über dessen Tokens), keine Großbuchstaben und das Logo. Lies beide vor jeder
+  (Farben nur über dessen Tokens), keine Großbuchstaben, keine scharfen
+  Ecken und das Logo. Lies beide vor jeder
   sichtbaren Änderung.
 - Prüf nach jeder Änderung mit `claude plugin validate .`. Gewollt sind die
   Warnung zur fehlenden `version` in `plugin.json` (Regel in `entwicklung.md`)

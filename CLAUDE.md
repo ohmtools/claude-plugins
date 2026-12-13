@@ -48,10 +48,11 @@ die die Änderung betrifft, vollständig.
 - Die Konventionen in `entwicklung.md` gelten auch für dich. Neue gehören
   dorthin, nicht hierher, denn die Entwicklungsinstanz im Projekt kennt nur
   das Plugin.
-- Die Übungsblatt-Vorlage folgt dem ohmtools-Design: `DESIGN.md` in
-  https://github.com/ohmtools/design, Abschnitt „Documents“, Farben nur über
-  dessen Tokens. Lies es vor jeder sichtbaren Änderung. Eine Regel, die sich
-  ändern soll, wird zuerst dort geändert, für alle Apps.
+- Das Aussehen der Übungsblatt-Vorlage steht in `DESIGN.md` hier (früher der
+  Abschnitt „Documents“ von https://github.com/ohmtools/design) und wird
+  hier entschieden. Aus dem Design-Repository kommen nur das Farbschema
+  (Farben nur über dessen Tokens) und das Logo. Lies beide vor jeder
+  sichtbaren Änderung.
 - Prüf nach jeder Änderung mit `claude plugin validate .`. Gewollt sind die
   Warnung zur fehlenden `version` in `plugin.json` (Regel in `entwicklung.md`)
   und, falls er kommt, der Hinweis auf eine Installationszeile für Claude Code

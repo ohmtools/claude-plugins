@@ -229,8 +229,8 @@ Einmal pro Chat, vor der ersten Änderung oder dem ersten Export.
      Komponenten, Einstellungen, Blatt, Popover), kopieren sie unverändert
      aus `github.com/ohmtools/design` (`npx --yes github:ohmtools/design
      add …`), und `src/index.css` importiert das Stylesheet.
-   - Vorlagen für Dokumente folgen dem ohmtools-Design (`DESIGN.md` im
-     Repository `github.com/ohmtools/design`, Abschnitt „Documents“): Schrift
+   - Vorlagen für Dokumente folgen den Regeln des Übungsblatts (`DESIGN.md`
+     im Repository `github.com/ohmtools/claude-plugins`): Schrift
      Geist, sonst die serifenlose Schrift des Werkzeugs, Zahlen als Daten in
      Monospace, Formeln in der Mathe-Schrift des Werkzeugs, Schwarz und Grau,
      keine Großbuchstaben und keine gesperrte Schrift, Linien statt Kästen

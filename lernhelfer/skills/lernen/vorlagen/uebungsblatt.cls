@@ -13,11 +13,9 @@
 %  uebungsblatt.cls und ohmtools-colors.sty liegen neben dem Blatt.
 %
 %  GRUNDREGEL: Das Design ist vollständig in dieser Datei festgelegt und
-%  folgt dem ohmtools-Design (github.com/ohmtools/design, DESIGN.md,
-%  "Documents"): Helvetica, Zahlen als Daten in Schreibmaschinenschrift,
+%  folgt DESIGN.md in github.com/ohmtools/claude-plugins: Helvetica, Zahlen als Daten in Schreibmaschinenschrift,
 %  Formeln in Computer Modern, sonst Schwarz und Grau; Rot nur für das, was
-%  die Lösung hinzufügt. Kein Rahmen, keine Balken, keine Kästen, keine
-%  Flächen, keine Großbuchstaben: Linien und Abstand. Im Dokument nur die
+%  die Lösung hinzufügt. Keine Großbuchstaben. Im Dokument nur die
 %  hier aufgeführten Befehle verwenden, keine eigenen Farben,
 %  Schriftgrößen, Abstände oder \newpage/\vspace.
 %
@@ -342,7 +340,7 @@
 % 9. Abschnitte: gegeben/gesucht, hinweisbox
 %    gegeben: Tabelle "Symbol | Bedeutung | Wert" (ohne Bedeutung zwei
 %    Spalten), Symbol in der Formelschrift, Werte in Schreibmaschinenschrift
-%    rechtsbündig; darunter die Zeile "Gesucht". Keine Kästen, nur Linien.
+%    rechtsbündig; darunter die Zeile "Gesucht".
 % =====================================================================
 \newcommand*\ub@werte{}
 \newcommand*\ub@gesuchtliste{}

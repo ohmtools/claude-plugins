@@ -60,8 +60,7 @@ booktabs, microtype. Schriften: Text in Helvetica, Zahlen als Daten
 Formeln in Computer Modern. Die Klasse trennt keine Wörter und setzt
 Flattersatz.
 
-Das Aussehen folgt dem ohmtools-Design: Schwarz und Grau, Linien statt
-Kästen, keine Großbuchstaben. Rot steht nur für das, was der
+Das Aussehen: Schwarz und Grau, keine Großbuchstaben. Rot steht nur für das, was der
 Lösungsvorschlag hinzufügt (Kapitel 11), nie in der Angabe.
 
 ---

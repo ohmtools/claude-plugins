@@ -7,7 +7,11 @@
   "plugins": [
     {
       "name": "lernhelfer",
-      "source": "./lernhelfer",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/ohmtools/lernhelfer",
+        "path": "lernhelfer"
+      },
       "description": "Lernumgebung für Oberstufe, Berufsschule und Studium: Claude erklärt, übt und fragt ab, mit deinen eigenen Skripten und Übungen. Am besten in einem Claude.ai-Projekt, wo sich Claude Fächer und Schwierigkeiten merkt; auch in einzelnen Chats nutzbar."
     },
     {

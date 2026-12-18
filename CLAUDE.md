@@ -27,5 +27,7 @@ Quelle `git-subdir` ohne `ref` darauf, also immer auf den Hauptzweig.
   lernhelfer@ohmtools`). In Claude Code ging das am 2026-12-18 mit beiden. Ob
   Claude.ai `git-subdir` annimmt und abgleicht, ist ungeprüft.
 - Halte `README.md` kurz, und committe nicht ohne Freigabe des Nutzers.
-- Bis zum 2026-12-18 lag der Lernhelfer hier. Sein Verlauf bis dahin steht nur
-  in diesem Repository (letzter Stand `802dd0a`).
+- Das Repository eines Plugins muss SHA-1 nutzen. Mit SHA-256 findet Claude.ai
+  den Commit nicht und bricht die Installation ab (2026-12-18).
+- Bis zum 2026-12-18 lag der Lernhelfer hier (letzter Stand `802dd0a`). Sein
+  Verlauf steht auch in ohmtools/lernhelfer.

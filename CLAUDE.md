@@ -24,8 +24,8 @@ Quelle `git-subdir` ohne `ref` darauf, also immer auf den Hauptzweig.
 - Prüf nach jeder Änderung mit `claude plugin validate .` und installier die
   Plugins zur Probe (`CLAUDE_CONFIG_DIR` auf einen leeren Ordner,
   `claude plugin marketplace add {ordner}`, `claude plugin install
-  lernhelfer@ohmtools`). In Claude Code ging das am 2026-12-18 mit beiden. Ob
-  Claude.ai `git-subdir` annimmt und abgleicht, ist ungeprüft.
+  lernhelfer@ohmtools`). In Claude Code ging das am 2026-12-18 mit beiden. In
+  Claude.ai ging die Installation des Lernhelfers, der Abgleich ist ungeprüft.
 - Halte `README.md` kurz, und committe nicht ohne Freigabe des Nutzers.
 - Das Repository eines Plugins muss SHA-1 nutzen. Mit SHA-256 findet Claude.ai
   den Commit nicht und bricht die Installation ab (2026-12-18).

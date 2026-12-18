@@ -12,7 +12,7 @@ Quelle `git-subdir` ohne `ref` darauf, also immer auf den Hauptzweig.
 
 - Ein neues Plugin bekommt einen Eintrag in `marketplace.json`, eine Zeile in
   der Tabelle im README und eine hier. Banner und Vorschaubild (`assets/`)
-  zeigen alle Plugins.
+  nennen bewusst keine einzelnen Plugins.
 - Doppelt und gleich zu halten: die Beschreibung jedes Plugins in
   `marketplace.json` und in seinem `plugin.json`, sein Ordner in
   `marketplace.json` und in seinem Repository, die Lizenz (`LICENSE`, README).

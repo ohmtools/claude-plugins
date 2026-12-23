@@ -25,7 +25,11 @@ Quelle `git-subdir` ohne `ref` darauf, also immer auf den Hauptzweig.
   Plugins zur Probe (`CLAUDE_CONFIG_DIR` auf einen leeren Ordner,
   `claude plugin marketplace add {ordner}`, `claude plugin install
   lernhelfer@ohmtools`). In Claude Code ging das am 2026-12-18 mit beiden. In
-  Claude.ai ging die Installation des Lernhelfers, der Abgleich ist ungeprüft.
+  Claude.ai ging die Installation des Lernhelfers.
+- Abgleich in Claude.ai (Stand 2026-12-23, Test läuft): Vermutlich löst ihn nur
+  ein Push in dieses Repository aus, nicht einer im Repository eines Plugins. Der
+  installierte Lernhelfer war vom 2026-12-18, 23:47 Uhr, eine Minute nach dem
+  letzten Commit hier, und spätere Commits in ohmtools/lernhelfer fehlten.
 - Halte `README.md` kurz, und committe nicht ohne Freigabe des Nutzers.
 - Das Repository eines Plugins muss SHA-1 nutzen. Mit SHA-256 findet Claude.ai
   den Commit nicht und bricht die Installation ab (2026-12-18).

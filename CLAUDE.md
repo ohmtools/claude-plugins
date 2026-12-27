@@ -31,8 +31,8 @@ Quelle `git-subdir` ohne `ref` darauf, also immer auf den Hauptzweig.
   hier vom 2026-12-23, 20:08 Uhr, war der Lernhelfer auf dem Stand von 20:03 Uhr
   (`e1f1ae9`), der Commit dort vom 2026-12-25 (`48e1fd7`) fehlte am 2026-12-27 noch.
   Nach dem Push hier vom 2026-12-27, 01:01 Uhr, war dagegen der Stand von 01:00 Uhr
-  (`677a633`) installiert. Am 2026-12-18 war es genauso. Nach jeder Änderung an einem Plugin deshalb auch
-  hier etwas pushen.
+  (`677a633`) installiert. Am 2026-12-18 war es genauso.
+  Nach jeder Änderung an einem Plugin deshalb auch hier etwas pushen.
 - Halte `README.md` kurz, und committe nicht ohne Freigabe des Nutzers.
 - Das Repository eines Plugins muss SHA-1 nutzen. Mit SHA-256 findet Claude.ai
   den Commit nicht und bricht die Installation ab (2026-12-18).
